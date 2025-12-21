@@ -1,0 +1,27 @@
+package practice_set;
+
+public class Product {
+
+	int id;
+	String name;
+	int price;
+	int qty;
+
+	public Product(int id, String name, int price, int qty) {
+		this.id = id;
+		this.name = name;
+		this.price = price;
+		this.qty = qty;
+
+	}
+
+	public String toString() {
+		return id + "-" + name + "-Price" + price + "-Qty" + qty;
+
+	}
+
+	public static void main(String[] args) {
+
+	}
+
+}
